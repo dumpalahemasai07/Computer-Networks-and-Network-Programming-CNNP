@@ -21,5 +21,5 @@ CNNP is where networking theory meets actual systems code. Instead of just readi
 
 ## About me
 - **Hemasai Dumpala** (Roll No: `2520030599`)
-- B.Tech CSE, 2nd Year — KL University, Hyderabad (Class of 2029)
+- B.Tech CSE, 2nd Year — KL University, Hyderabad 
 - [GitHub](https://github.com/dumpalahemasai07) · [LinkedIn](https://www.linkedin.com/in/hemasai-dumpala07/)
